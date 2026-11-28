@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "from": 0,
+  "to": 8,
+  "src": "changting/clips/s01.mp4",
+  "type": "video"
+ },
+ {
+  "from": 57.2,
+  "to": 65,
+  "src": "changting/clips/s08.mp4",
+  "type": "video"
+ },
+ {
+  "from": 151,
+  "to": 157,
+  "src": "changting/clips/s20.mp4",
+  "type": "video"
+ }
+]
